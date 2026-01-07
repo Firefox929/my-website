@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Park Villa Hotel — Vilnius</title>
+  <meta name="description" content="Park Villa Hotel in Antakalnis, Vilnius — riverside stay near Valakampių paplūdimys. Free parking, Wi-Fi, SPA zone and restaurant." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top" aria-label="Park Villa Hotel">
+        <span class="brand__mark">PV</span>
+        <span class="brand__text">Park Villa Hotel</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#rooms" data-i18n="nav_rooms">Rooms</a>
+        <a href="#book-direct" data-i18n="nav_book">Book direct</a>
+        <a href="#location" data-i18n="nav_location">Location</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="lang" id="langToggle" type="button" aria-label="Toggle language">
+          <span class="lang__pill" id="langPill">EN</span>
+        </button>
+
+        <a class="btn btn--primary" href="#book-direct" data-i18n="cta_book_direct">Book direct</a>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobilemenu" id="mobilemenu" hidden>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#rooms" data-i18n="nav_rooms">Rooms</a>
+      <a href="#book-direct" data-i18n="nav_book">Book direct</a>
+      <a href="#location" data-i18n="nav_location">Location</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <p class="eyebrow" data-i18n="hero_eyebrow">Riverside hotel in Antakalnis, Vilnius</p>
+      <h1 class="hero__title" data-i18n="hero_title">A quiet stay by the Neris River</h1>
+      <p class="hero__subtitle" data-i18n="hero_subtitle">
+        Calm green surroundings near <strong>Valakampių paplūdimys</strong>, ~10 minutes by car to Vilnius Old Town.
+      </p>
+
+      <ul class="perks">
+        <li data-i18n="perk_parking">Free parking</li>
+        <li data-i18n="perk_wifi">Wi-Fi</li>
+        <li data-i18n="perk_spa">SPA zone</li>
+        <li data-i18n="perk_rest">Restaurant</li>
+      </ul>
+
+      <div class="scrollhint" data-i18n="scrollhint">Scroll to explore</div>
+    </div>
+  </section>
+
+  <main>
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="about_title">About the hotel</h2>
+          <p class="muted" data-i18n="about_text">
+            Park Villa Hotel is located on the Neris river bank in Antakalnis — a quiet green area close to Valakampių paplūdimys and only ~10 minutes by car to Vilnius Old Town.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="card">
+            <h3 data-i18n="about_card1_title">Great location</h3>
+            <p class="muted" data-i18n="about_card1_text">Riverside walks, pine forest, sports courts and beach nearby.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="about_card2_title">Comfort & services</h3>
+            <p class="muted" data-i18n="about_card2_text">Air-conditioned rooms, private bathrooms, minibar and 24/7 reception.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="about_card3_title">Breakfast & restaurant</h3>
+            <p class="muted" data-i18n="about_card3_text">Buffet breakfast and on-site restaurant with international and Lithuanian dishes.</p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <button class="gitem" data-img="images/hotel-1.jpg" aria-label="Open image">
+            <img src="images/hotel-1.jpg" alt="Hotel exterior" loading="lazy">
+          </button>
+          <button class="gitem" data-img="images/hotel-2.jpg" aria-label="Open image">
+            <img src="images/hotel-2.jpg" alt="Hotel exterior" loading="lazy">
+          </button>
+          <button class="gitem" data-img="images/breakfast.jpg" aria-label="Open image">
+            <img src="images/breakfast.jpg" alt="Breakfast buffet" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rooms -->
+    <section class="section" id="rooms">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="rooms_title">Rooms</h2>
+          <p class="muted" data-i18n="rooms_subtitle">
+            Choose from comfortable room types — some with balconies, terraces, or a jacuzzi.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="roomcard">
+            <div class="roomcard__media" data-img="images/room-1.jpg">
+              <img src="images/room-1.jpg" alt="Room photo" loading="lazy">
+            </div>
+            <div class="roomcard__body">
+              <h3 data-i18n="room_economy">Economy Double Room</h3>
+              <p class="muted" data-i18n="room_economy_desc">19 m² • air-conditioning • private bathroom • minibar</p>
+              <div class="price">
+                <span data-i18n="from">From</span>
+                <strong>€60</strong>
+                <span class="muted" data-i18n="per_night">/ night</span>
+              </div>
+              <a class="btn btn--ghost" href="#book-direct" data-select-room="economy" data-i18n="check_availability">Check availability</a>
+            </div>
+          </div>
+
+          <div class="roomcard">
+            <div class="roomcard__media" data-img="images/room-2.jpg">
+              <img src="images/room-2.jpg" alt="Room photo" loading="lazy">
+            </div>
+            <div class="roomcard__body">
+              <h3 data-i18n="room_double">Double or Twin Room</h3>
+              <p class="muted" data-i18n="room_double_desc">19 m² • private bathroom • TV • minibar</p>
+              <div class="price">
+                <span data-i18n="from">From</span>
+                <strong>€65</strong>
+                <span class="muted" data-i18n="per_night">/ night</span>
+              </div>
+              <a class="btn btn--ghost" href="#book-direct" data-select-room="double" data-i18n="check_availability">Check availability</a>
+            </div>
+          </div>
+
+          <div class="roomcard">
+            <div class="roomcard__media" data-img="images/hotel-2.jpg">
+              <img src="images/hotel-2.jpg" alt="Hotel view" loading="lazy">
+            </div>
+            <div class="roomcard__body">
+              <h3 data-i18n="room_balcony">Double Room with Balcony</h3>
+              <p class="muted" data-i18n="room_balcony_desc">18 m² • balcony • garden/river view</p>
+              <div class="price">
+                <span data-i18n="from">From</span>
+                <strong>€70</strong>
+                <span class="muted" data-i18n="per_night">/ night</span>
+              </div>
+              <a class="btn btn--ghost" href="#book-direct" data-select-room="balcony" data-i18n="check_availability">Check availability</a>
+            </div>
+          </div>
+
+          <div class="roomcard">
+            <div class="roomcard__media" data-img="images/room-1.jpg">
+              <img src="images/room-1.jpg" alt="Room photo" loading="lazy">
+            </div>
+            <div class="roomcard__body">
+              <h3 data-i18n="room_jacuzzi">Deluxe Double Room with Jacuzzi</h3>
+              <p class="muted" data-i18n="room_jacuzzi_desc">35 m² • jacuzzi (extra) • ideal for couples</p>
+              <div class="price">
+                <span data-i18n="from">From</span>
+                <strong>€134</strong>
+                <span class="muted" data-i18n="per_night">/ night</span>
+              </div>
+              <a class="btn btn--ghost" href="#book-direct" data-select-room="jacuzzi" data-i18n="check_availability">Check availability</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book direct -->
+    <section class="section" id="book-direct">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="book_title">Book direct</h2>
+          <p class="muted" data-i18n="book_subtitle">Send a request — we’ll confirm availability and final price.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <form id="directForm" class="form">
+              <div class="row">
+                <div>
+                  <label for="checkin" data-i18n="checkin">Check-in</label>
+                  <input id="checkin" name="checkin" type="date" required>
+                </div>
+                <div>
+                  <label for="checkout" data-i18n="checkout">Check-out</label>
+                  <input id="checkout" name="checkout" type="date" required>
+                </div>
+              </div>
+
+              <div class="row">
+                <div>
+                  <label for="guests" data-i18n="guests">Guests</label>
+                  <select id="guests" name="guests">
+                    <option>1</option><option selected>2</option><option>3</option><option>4</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="roomtype" data-i18n="roomtype">Room type</label>
+                  <select id="roomtype" name="roomtype">
+                    <option value="economy" data-i18n="room_economy">Economy Double Room</option>
+                    <option value="double" data-i18n="room_double">Double or Twin Room</option>
+                    <option value="balcony" data-i18n="room_balcony">Double Room with Balcony</option>
+                    <option value="terrace" data-i18n="room_terrace">Superior Double/Twin with Terrace</option>
+                    <option value="triple" data-i18n="room_triple">Triple Room</option>
+                    <option value="single" data-i18n="room_single">Standard Single Room</option>
+                    <option value="jacuzzi" data-i18n="room_jacuzzi">Deluxe Double Room with Jacuzzi</option>
+                  </select>
+                </div>
+              </div>
+
+              <label for="contactdetails" data-i18n="contact_details_label">Your contact details</label>
+              <textarea id="contactdetails" name="contactdetails" rows="3"
+                placeholder="Name + phone/email (so the hotel can confirm your booking)"></textarea>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit" data-i18n="send_request">Send request</button>
+                <a class="btn btn--ghost" href="https://www.booking.com/hotel/lt/park-villa.lt.html" target="_blank" rel="noopener" data-i18n="booking_link">Booking.com</a>
+              </div>
+
+              <p class="muted small" data-i18n="form_hint">
+                This opens your email app with a ready-made request (no backend needed).
+              </p>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="price_compare_title">Price comparison</h3>
+
+            <div class="pc">
+              <div class="pc__row">
+                <span data-i18n="direct_price">Direct price</span>
+                <strong id="directPrice">€—</strong>
+              </div>
+              <div class="pc__row">
+                <span data-i18n="booking_price">Booking</span>
+                <strong id="bookingPrice">€—</strong>
+              </div>
+              <div class="pc__row pc__save">
+                <span data-i18n="you_save">You save</span>
+                <strong id="youSave">€—</strong>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <h4 data-i18n="engine_title">Booking engine</h4>
+            <p class="muted" data-i18n="engine_text">Cloudbeds / Beds24 widget ready — placeholder below.</p>
+
+            <div class="widgetbox" aria-label="Booking engine placeholder">
+              <span data-i18n="widget_placeholder">Paste booking engine widget here later.</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <p class="muted small">
+              <span data-i18n="hotel_phone_label">Hotel phone</span>:
+              <strong><a href="tel:+37065539808">+370 655 39808</a></strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section" id="location">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="location_title">Location</h2>
+          <p class="muted" data-i18n="location_text">Vaidilutės g. 6A, LT-10100 Vilnius, Lithuania (Antakalnis).</p>
+        </div>
+
+        <div class="mapcard">
+          <iframe
+            title="Park Villa Hotel location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Vaidilut%C4%97s%206A,%20Vilnius&output=embed">
+          </iframe>
+          <div class="mapcard__actions">
+            <a class="btn btn--ghost" target="_blank" rel="noopener"
+              href="https://maps.app.goo.gl/XwcxnFhoJXHSeH9AA" data-i18n="open_maps">Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="contact_title">Contact</h2>
+          <p class="muted" data-i18n="contact_text">For direct booking requests, use the form above or call.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3 data-i18n="contact_details">Details</h3>
+            <div class="kv">
+              <div><span data-i18n="phone">Phone</span><a href="tel:+37065539808">+370 655 39808</a></div>
+              <div><span data-i18n="address">Address</span><span>Vaidilutės g. 6A, Vilnius</span></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="quick_notes">Quick notes</h3>
+            <ul class="bullets">
+              <li data-i18n="note1">Free Wi-Fi throughout the hotel</li>
+              <li data-i18n="note2">Free private parking on-site</li>
+              <li data-i18n="note3">Airport shuttle available (extra)</li>
+              <li data-i18n="note4">Pets not allowed</li>
+            </ul>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__left">
+            <strong>Park Villa Hotel</strong>
+            <span class="muted">© <span id="year"></span></span>
+          </div>
+          <div class="footer__right">
+            <a class="link" href="#top" data-i18n="back_to_top">Back to top ↑</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
